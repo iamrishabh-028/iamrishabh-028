@@ -1,6 +1,7 @@
 <p><img src="assets/header.svg" width="100%" alt="Rishabh — developer in the making, building Auralyq, a music app. Learning by building, one project at a time">
 
 <p align="center">
+  <a href="https://discord.com/users/1291009511246659716"><img src="https://img.shields.io/badge/Discord-Add%20Me-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
   <a href="https://github.com/iamrishabh-028"><img src="https://img.shields.io/badge/GitHub-iamrishabh-028-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
   <img src="https://komarev.com/ghpvc/?username=iamrishabh-028&label=PROFILE%20VIEWS&color=c99ad1&style=for-the-badge" alt="Profile views">
 </p>
