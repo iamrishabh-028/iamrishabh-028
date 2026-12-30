@@ -6,7 +6,7 @@
   <img src="https://komarev.com/ghpvc/?username=iamrishabh-028&label=PROFILE%20VIEWS&color=c99ad1&style=for-the-badge" alt="Profile views">
 </p>
 
-<p align="center"><i>"Talk is cheap. Show me the code."</i> — Linus Torvalds</p>
+<p align="center"><i>"Code is like humor. When you have to explain it, it's bad."</i> — Cory House</p>
 
 ---
 
